@@ -1,0 +1,613 @@
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+  padding: 8px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background: var(--accent);
+}
+
+.btn.outline {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+}
+
+.btn.outline:hover {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+/* =========================
+   HERO (MINIMAL)
+========================= */
+
+.hero {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+/* =========================
+   SECTION HEADER
+========================= */
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 30px;
+  color: var(--primary);
+}
+
+.section-header p {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+/* =========================
+   GALLERY
+========================= */
+
+.gallery-section {
+  padding: 80px 8%;
+  background: #f9fafb;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.gallery-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-card .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 60, 109, 0.75);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-card:hover .overlay {
+  opacity: 1;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-section {
+  padding: 80px 8%;
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.about-text-card {
+  background: #f9fafb;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px 20px;
+}
+
+.about-text-card p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--text-muted);
+}
+
+.about-text-card p:not(:last-child) {
+  margin-bottom: 12px;
+}
+
+.about-highlights {
+  display: grid;
+  gap: 18px;
+}
+
+.highlight-card {
+  padding: 20px;
+  border-radius: 10px;
+  background: #f9fafb;
+  border-left: 4px solid var(--primary);
+}
+
+/* =========================
+   COURSES
+========================= */
+
+.courses-section {
+  padding: 80px 8%;
+  background: #f9fafb;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.course-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+}
+
+.course-card h3 {
+  font-size: 18px;
+  color: var(--primary);
+}
+
+.course-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  flex-grow: 1;
+}
+
+.apply-btn {
+  align-self: flex-end;
+  margin-top: auto;
+  padding: 8px 16px;
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+}
+
+/* =========================
+   TEACHERS
+========================= */
+
+.teachers-section {
+  padding: 80px 8%;
+}
+
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.teacher-card {
+  background: #f9fafb;
+  border-radius: 14px;
+  padding: 26px 22px;
+  text-align: center;
+  border: 1px solid var(--border);
+}
+
+.teacher-card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin-bottom: 14px;
+  border: 3px solid var(--primary);
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section {
+  padding: 80px 8%;
+  background: #f9fafb;
+}
+
+.contact-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.contact-card {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 26px 22px;
+  border: 1px solid var(--border);
+}
+
+/* =========================
+   DIRECT MESSAGE
+========================= */
+
+.direct-message {
+  margin-top: 60px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 30px;
+  border: 1px solid var(--border);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+/* =========================
+   CONTACT FORM – FIXED
+========================= */
+
+.message-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+/* Full width textarea */
+.message-form textarea {
+  grid-column: 1 / -1;
+  resize: vertical;
+  min-height: 120px;
+}
+
+/* Inputs & textarea */
+.message-form input,
+.message-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.message-form input:focus,
+.message-form textarea:focus {
+  border-color: var(--primary);
+}
+
+/* Button center */
+.message-form button {
+  grid-column: 1 / -1;
+  justify-self: center;
+  padding: 10px 22px;
+  font-size: 14px;
+  margin-top: 6px;
+}
+@media (max-width: 600px) {
+  .message-form {
+    grid-template-columns: 1fr;
+  }
+
+  .message-form button {
+    width: 100%;
+  }
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  background: var(--primary);
+  color: #ffffff;
+  text-align: center;
+  padding: 18px 10px;
+  font-size: 14px;
+}
+
+/* =========================
+   MOBILE (SAFE)
+========================= */
+
+@media (max-width: 768px) {
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .courses-grid,
+  .teachers-grid {
+    gap: 16px;
+  }
+
+  .hero h2 {
+    font-size: 26px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+}
+/* =========================
+   FLOATING 3 DOT MENU
+========================= */
+
+.floating-menu {
+  position: fixed;
+  top: 18px;
+  right: 24px;
+  z-index: 3000;
+  display: none;
+}
+
+.floating-menu .dots {
+  width: 44px;
+  height: 44px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.floating-links {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+  overflow: hidden;
+  display: none;
+  min-width: 190px;
+}
+
+.floating-links a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  font-size: 14px;
+  color: var(--text-dark);
+  border-bottom: 1px solid var(--border);
+}
+
+.floating-links a:last-child {
+  border-bottom: none;
+}
+
+.floating-links a:hover {
+  background: #f9fafb;
+}
+
+.floating-menu {
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.floating-menu {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.floating-menu[style*="block"] {
+  opacity: 1;
+  transform: scale(1);
+}
+/* =========================
+   STUDENT LOGIN
+========================= */
+
+.login-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 16px;
+  background: #f9fafb;
+}
+
+.login-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  border: 1px solid var(--border);
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 26px;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.login-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-form input {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  outline: none;
+}
+
+.login-form input:focus {
+  border-color: var(--primary);
+}
+
+.login-form button {
+  margin-top: 10px;
+}
+
+.login-footer {
+  margin-top: 18px;
+}
+
+.login-footer a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 28px 22px;
+  }
+
+  .login-card h2 {
+    font-size: 22px;
+  }
+}
+/* =========================
+   STUDENT REGISTRATION
+========================= */
+
+.register-section {
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 16px;
+  background: #f9fafb;
+}
+
+.register-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  border: 1px solid var(--border);
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+}
+
+.register-card h2 {
+  font-size: 26px;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.register-card p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.register-form input,
+.register-form select,
+.register-form textarea {
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  outline: none;
+}
+
+.register-form input:focus,
+.register-form select:focus,
+.register-form textarea:focus {
+  border-color: var(--primary);
+}
+
+.register-form button {
+  margin-top: 10px;
+}
+
+.register-footer {
+  margin-top: 18px;
+}
+
+.register-footer a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.register-footer a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 28px 22px;
+  }
+
+  .register-card h2 {
+    font-size: 22px;
+  }
+}
+

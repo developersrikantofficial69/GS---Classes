@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GS Classes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-container">
+
+      <!-- BRANDING -->
+      <div class="branding">
+        <img src="assets/images/logo.png" class="logo" alt="GS Classes Logo">
+
+        <div class="brand-text">
+          <h1>GS Classes</h1>
+          <p>Your Gateway to Academic Excellence</p>
+        </div>
+      </div>
+
+      <!-- NAVBAR -->
+      <nav class="navbar">
+        <a href="index.html" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="teachers.html">Teachers</a>
+        <a href="#contact">Contact</a>
+        <a href="student-login.html" class="btn primary">Student Login</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main id="home">
+
+    <!-- HERO (MINIMAL) -->
+    <section class="hero">
+      <h2>Welcome to GS Classes</h2>
+      <p>Your trusted partner in academic excellence.</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery-section" id="gallery">
+      <div class="section-header">
+        <h2>Our Learning Environment</h2>
+        <p>A glimpse into GS Classes classrooms and activities</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="assets/images/gallery1.jpg" alt="Classroom">
+          <div class="overlay">Focused Learning</div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="assets/images/gallery2.jpg" alt="Students">
+          <div class="overlay">Student Success</div>
+        </div>
+
+        <div class="gallery-card">
+          <img src="assets/images/gallery3.jpg" alt="Teaching">
+          <div class="overlay">Expert Guidance</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about">
+      <div class="about-container">
+
+        <div class="about-text">
+          <h2>About GS Classes</h2>
+
+          <div class="about-text-card">
+            <p>
+              Welcome to our family GS Classes. We are dedicated to providing
+              quality education with a strong academic foundation.
+              Our goal is to nurture students with the right guidance,
+              discipline, and conceptual clarity.
+            </p>
+
+            <p>
+              With experienced teachers, a friendly learning environment,
+              and structured courses, we help students achieve consistent
+              academic growth and confidence.
+            </p>
+          </div>
+        </div>
+
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <h3>Experienced Faculty</h3>
+            <p>Qualified teachers focused on concept clarity and results.</p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>Structured Learning</h3>
+            <p>Well-planned courses aligned with academic requirements.</p>
+          </div>
+
+          <div class="highlight-card">
+            <h3>Student-Focused</h3>
+            <p>Personal attention and doubt-solving support.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+      <div class="section-header">
+        <h2>Contact Us</h2>
+        <p>Get in touch for admissions and enquiries</p>
+      </div>
+
+      <div class="contact-container">
+
+        <div class="contact-card">
+          <h3>📍 Address</h3>
+          <p>
+            GS Classes - Bus Stand,<br>Near By Hanuman Mandir,Bishrampur 
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <h3>📞 Phone</h3>
+          <p>+91 7857893887<br>+91 9631853468</p>
+        </div>
+
+        <div class="contact-card">
+          <h3>📧 Email</h3>
+          <p>mahikumar31108@gmail.com</p>
+        </div>
+
+      </div>
+
+      <!-- DIRECT MESSAGE -->
+      <div class="direct-message">
+        <h3>Send Us a Message</h3>
+        <p>Have any questions? Feel free to message us directly.</p>
+
+        <form class="message-form">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="4" placeholder="Type your message here..." required></textarea>
+          <button type="submit" class="btn primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="floating-menu" id="floatingMenu">
+  <span class="dots">⋮</span>
+  <div class="floating-links" id="floatingLinks">
+    <a href="index.html">Home</a>
+    <a href="#about">About</a>
+    <a href="courses.html">Courses</a>
+    <a href="teachers.html">Teachers</a>
+    <a href="#contact">Contact</a>
+    <a href="student-login.html">Student Login</a>
+  </div>
+</div>
+
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>
+      © 2026 GS Classes. All Rights Reserved.  
+      Co-managed & developed by Srikant ❤️ Contact: 6205866490
+    </p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+  <script src="js/courses.js"></script>
+  <script src="js/navbar.js"></script>
+
+</body>
+</html>

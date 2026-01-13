@@ -1,0 +1,149 @@
+/* =========================
+   HEADER & BRANDING
+========================= */
+
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.branding {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  width: 70px;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.brand-text h1 {
+  font-size: 22px;
+  margin: 0;
+}
+
+.brand-text p {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+/* =========================
+   NAVBAR (DESKTOP)
+========================= */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  position: relative;
+}
+
+.navbar a.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.navbar a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: var(--accent);
+  transition: width 0.3s;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   MOBILE (≤768px)
+========================= */
+
+@media (max-width: 768px) {
+
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 16px;
+  }
+
+  .branding {
+    gap: 12px;
+  }
+
+  .logo {
+    width: 50px;
+  }
+
+  .brand-text h1 {
+    font-size: 18px;
+  }
+
+  .brand-text p {
+    font-size: 12px;
+  }
+
+  .navbar {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 6px;
+  }
+
+  .navbar a {
+    font-size: 14px;
+  }
+
+  .navbar .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* =========================
+   GLOBAL SAFETY
+========================= */
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+/* =========================
+   FLOATING MENU – ANTI BLINK
+========================= */
+
+.floating-menu {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.floating-menu[style*="block"] {
+  opacity: 1;
+  transform: scale(1);
+}
+
